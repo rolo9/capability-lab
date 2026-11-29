@@ -10,6 +10,7 @@
 
 - 統計・AIの基礎 1 — [平均が0 gでも、測定のずれはある](statistics-ai/01-observations/README.md)
 - 統計・AIの基礎 2 — [温度で予測を変えると、何がよくなるか](statistics-ai/02-reading-a-line/README.md)
+- 統計・AIの基礎 3 — [前の9回で決めた予測は、次の測定でも使えるか](statistics-ai/03-holdout/README.md)
 
 ## まず概念を思い出す
 
