@@ -51,6 +51,8 @@ For each external dataset, record its name and provider, the original source and
 - Avoid unnecessary setup detours and speculative refactors. Preserve work before environment transitions; do not infer current damage from historical incidents.
 - Preserve meaningful decisions, learning history, verified artifacts and AI-owned operational state proactively; verify writes by read-back.
 - Before changing code or environment, relate the change to learning value, clean-clone replay and eventual public delivery. Do not treat an import workaround as the entire solution.
+- 実行手順を案内する前に、現行のDocker手順・依存定義・対象Notebookを照合する。別の実行環境を使った検証は、検証した環境を明記して記録する。Hiroへの実行案内には合意済みの環境を使う。
+- 誤りを指摘されたら、元の依頼で達成すべきことに戻り、そのターンで進められる訂正・検証・再開まで実施する。Hiroの端末操作や判断が必要な工程に到達したら、どこまで終えたかと、何を一つ行えば再開できるかを示す。
 - On restart, read README Current, this contract, referenced actual artifacts and open Issues. Use dated records as evidence, not competing current task lists. Do not ask the Human to restate recoverable history.
 
 ## Historical evidence — not current instructions
