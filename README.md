@@ -2,6 +2,8 @@
 
 A public learning repository for building durable technical and quantitative capability in an AI-first environment.
 
+For a learning session, start with the [learning contract](LEARNING_CONTRACT.md) and the named [unit](learning/README.md) or [Notebook](notebooks). For the handwritten-digit comparison, open the [Mac execution guide](docs/docker-setup-mac.md) and [comparison Notebook](notebooks/mnist-svm-comparison.ipynb). For curriculum design use the [roadmap](ROADMAP.md). Keep results with the relevant unit, experiment or issue.
+
 ## Purpose and horizon
 
 **AI-first operation, Human-owned understanding.**
