@@ -20,7 +20,7 @@ The [learning roadmap](ROADMAP.md) defines the curriculum. Before asking the Hum
 
 各学習単元の冒頭から、共通の[Docker環境構築編（Apple Silicon Mac）](docs/docker-setup-mac.md)へ直接たどれるようにする。単元内の実行手順は、その手順で作ったコンテナと教材の版を前提とし、単元固有の追加準備があれば明示する。
 
-The current scope, coverage, open gaps and next work are maintained in [README Current](README.md#current--hc09-2026-11-25), not in accumulating session instructions inside this contract.
+The current scope, coverage, open gaps and next work are maintained in [README](README.md) and the linked [2.0 trial](learning/human-capability-2-proposal.md), not in accumulating session instructions inside this contract.
 
 A reader should be able to follow repository instructions to repeat the core learning experiments within the explicitly tested environment, with substantially equivalent results and an explanation of the reasoning. Record prerequisites, build/start/mount/import steps, data inputs, execution order, expected results and verification evidence when implementing a workflow. A local Mac bind mount is valid if its method is documented and does not rely on unpublished state or a particular user's absolute path.
 
@@ -36,8 +36,8 @@ For each external dataset, record its name and provider, the original source and
 
 ## Division of labor
 
-- Human: formulate and understand problems, write/modify substantive learning code, execute and interpret, make decisions.
-- AI: design coherent exercises, explain principles, review code and outcomes, troubleshoot, handle repetitive research/documentation and maintain operational continuity.
+- Human: define the question and acceptance criteria, change a consequential condition, verify the effect and interpret the result. On a phone, specify the change and examine the evidence returned by AI. When coding itself is the learning goal, write or modify the relevant code directly.
+- AI: implement delegated code, prepare and run comparisons, design coherent exercises, explain principles, review code and outcomes, troubleshoot, handle repetitive research/documentation and maintain operational continuity.
 - AI can generate scaffolding and examples; never confuse AI-produced code or assisted runs with Human-acquired understanding.
 - Distinguish encountered/practiced content from understanding evidenced by explanation or adaptation, and from independently demonstrated capability. An OK acknowledgment alone does not certify any of these.
 
@@ -53,11 +53,11 @@ For each external dataset, record its name and provider, the original source and
 - Before changing code or environment, relate the change to learning value, clean-clone replay and eventual public delivery. Do not treat an import workaround as the entire solution.
 - 実行手順を案内する前に、現行のDocker手順・依存定義・対象Notebookを照合する。別の実行環境を使った検証は、検証した環境を明記して記録する。Hiroへの実行案内には合意済みの環境を使う。
 - 誤りを指摘されたら、元の依頼で達成すべきことに戻り、そのターンで進められる訂正・検証・再開まで実施する。Hiroの端末操作や判断が必要な工程に到達したら、どこまで終えたかと、何を一つ行えば再開できるかを示す。
-- On restart, read README Current, this contract, referenced actual artifacts and open Issues. Use dated records as evidence, not competing current task lists. Do not ask the Human to restate recoverable history.
+- On restart, read the README, this contract and relevant artifacts or issues. Even without a question or video, offer one topic under the 2.0 trial. Keep routine learning within HC. Refer only cross-domain design changes, application by another team, technology adoption decisions and trial evaluation to AI Native OS. Use dated records as evidence, not competing current task lists. Do not ask the Human to restate recoverable history.
 
 ## Historical evidence — not current instructions
 
-The sections below preserve the earlier checkpoints and failures. Their runtime choices, observations and next-step instructions apply to their dates and recipients; they are not today's task list. README Current supersedes them for current state and sequencing. Retaining these records does not declare the incidents resolved.
+The sections below preserve the earlier checkpoints and failures. Their runtime choices, observations and next-step instructions apply to their dates and recipients; they are not today's task list. The current README supersedes them for current state and sequencing. Retaining these records does not declare the incidents resolved.
 
 ### Verified checkpoint — 2026-10-12
 - Repository `rolo9/capability-lab` main includes commit `f045b64`: JupyterLab dependency files and `notebooks/inventory_analysis.ipynb`.
