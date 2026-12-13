@@ -10,6 +10,8 @@ Hiroは目的・許せない失敗・採否を決め、核心条件を自分で�
 
 ## スマホで一つの判断まで進む
 
+[Instagramの写真保存](https://youtu.be/K5AyZ_tuDs0)からの比較。画像もCSVもバイト列。分割だけでは欠損を補えない。[Cephの消失訂正符号](https://docs.ceph.com/en/latest/rados/operations/erasure-code/)を参考に、4 TBを3重複製すると12 TB、Reed–Solomon 4+2なら6 TB。各断片が別サーバーなら2台の停止に耐えるが、同一ラックに3断片があればそのラック停止時はどうか。容量以外に復旧時の通信・計算も比べる。
+
 [APIがあるのに、なぜMCPが必要なのでしょう？](https://youtu.be/ioRXbtIrSKQ)（公開説明からの発展）。[MCPのツール仕様](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)。APIでできる操作と、AIアプリが使える道具の発見・呼び出しを分ける。予定登録の応答が途切れた例で、tools/list で登録機能を発見できても登録済みかは分からない。再送前に一意な識別子で照合できるか。下の重複防止の例につなげる。
 
 [AIデータセンターはなぜ原発1基分の電気を使うのか？](https://youtu.be/5DzDTZShjPM)からの比較例（題名を起点にした仮定）。[IEAの設備別解説](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai)。同じ仕事を100 kWで2時間、160 kWで1時間。後者は電力量を200から160 kWhに減らせるが、供給上限が120 kWならそのままでは実行できない。処理の並列度を決めるとき、瞬間の上限と完了までの総量のどちらが制約かを区別する。
