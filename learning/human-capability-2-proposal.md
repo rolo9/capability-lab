@@ -10,6 +10,8 @@ Hiroは目的・許せない失敗・採否を決め、核心条件を自分で�
 
 ## スマホで一つの判断まで進む
 
+[26 再帰的自己改善](https://youtu.be/DP2jDcVamEQ)、[27 日本のサイバー攻撃](https://youtu.be/aLtTGt4OGvo)（公開説明からの応用）。採点基準と代理指標を区別する。予約できない頻度を尋ねたいとき「予約」の語だけで合格にすると、振替方法しか聞かない質問も通る。基準を先に固定し、未使用の問いで見逃しを確認する。攻撃に関する統計でも、観測件数・被害社数・AI利用の証拠を分け、件数増加だけから原因を推定しない。
+
 [22 AI時代の言語選択](https://youtu.be/Hsh8JBhmths)、[23 URLとDNS・TCP・TLS・HTTP](https://youtu.be/l-uiUcloL-U)、[24 エージェンティックRAG](https://youtu.be/RsYWrifD2hk)、[25 1億人のメッセージアプリ](https://youtu.be/7bcq11ZlN9g)（公開説明からの応用）。実行環境とメモリ要件から言語を選ぶ。通信が途中で切れた場合、応答が届かなかったことと未保存を区別する。既存の再送実験に、動画の共有順と動画IDを分ける例を追加。同じ4本を2回受け取っても初回視聴の集計は4本、再視聴の履歴を残すなら別のイベントとして扱う。「何本共有したか」はIDの集計、「その回を設計に反映したか」は変更先の証拠が必要。[検索方法の比較](https://docs.langchain.com/oss/python/deepagents/retrieval)では、照会先が固定なら直接調べ、必要な資料が途中で変わるときに追加検索する。
 
 [17 RAGとファインチューニング](https://youtu.be/eM2nAvuSozg)、[18 ChatGPTの回答生成](https://youtu.be/zUx8_h3QBC0)、[19 Claude CodeとCodex](https://youtu.be/BQ9FxYEd3I8)、[20 半導体・メモリ需要](https://youtu.be/nhHUFHOM-yc)、[21 LLMの同時処理](https://youtu.be/9Sfr0RIXlsg)（公開説明からの応用）。検索で旧版と新版が同時に見つかったとき、正しい版を選べるか。既存の検索比較で「該当資料が候補に入ったか」と「現行版を根拠に答えたか」を分ける。更新後に再取得して確かめる操作までがエージェントの仕事。生成時には入力の処理と逐次生成を区別する。[連続バッチ処理](https://huggingface.co/docs/transformers/continuous_batching)では、生成中の計算結果を保持するメモリも制約になる。同じ人数でも短い質問と長文資料付きで同時に処理できる件数が変わり得る。
