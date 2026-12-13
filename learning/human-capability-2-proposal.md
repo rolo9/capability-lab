@@ -10,6 +10,8 @@ Hiroは目的・許せない失敗・採否を決め、核心条件を自分で�
 
 ## スマホで一つの判断まで進む
 
+[17 RAGとファインチューニング](https://youtu.be/eM2nAvuSozg)、[18 ChatGPTの回答生成](https://youtu.be/zUx8_h3QBC0)、[19 Claude CodeとCodex](https://youtu.be/BQ9FxYEd3I8)、[20 半導体・メモリ需要](https://youtu.be/nhHUFHOM-yc)、[21 LLMの同時処理](https://youtu.be/9Sfr0RIXlsg)（公開説明からの応用）。検索で旧版と新版が同時に見つかったとき、正しい版を選べるか。既存の検索比較で「該当資料が候補に入ったか」と「現行版を根拠に答えたか」を分ける。更新後に再取得して確かめる操作までがエージェントの仕事。生成時には入力の処理と逐次生成を区別する。[連続バッチ処理](https://huggingface.co/docs/transformers/continuous_batching)では、生成中の計算結果を保持するメモリも制約になる。同じ人数でも短い質問と長文資料付きで同時に処理できる件数が変わり得る。
+
 [Instagramの写真保存](https://youtu.be/K5AyZ_tuDs0)からの比較。画像もCSVもバイト列。分割だけでは欠損を補えない。[Cephの消失訂正符号](https://docs.ceph.com/en/latest/rados/operations/erasure-code/)を参考に、4 TBを3重複製すると12 TB、Reed–Solomon 4+2なら6 TB。各断片が別サーバーなら2台の停止に耐えるが、同一ラックに3断片があればそのラック停止時はどうか。容量以外に復旧時の通信・計算も比べる。
 
 数学への接続。XORは2で割った余りでの加算。リード・ソロモン符号の消失復元は有限体上の多項式補間。5で割った余りで f(x)=2x+3 の x=0,1,2,3 に対する値は3,0,2,4。後ろの2点から傾き2、切片3を復元できる。消失位置が既知の場合と、誤りの位置も未知の場合は区別する。
