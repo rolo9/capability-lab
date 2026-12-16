@@ -3,6 +3,8 @@
 > **2026-12-12　[Human Capability 2.0](learning/human-capability-2-proposal.md)を試行採用。** 実践で見つけた問いと、統計・ML・DL・Physical AIの体系学習を並行する。開発テーマが続いた次の学習機会には、HCが体系側から一題を提示する。
 > 旧ロードマップと保留前の再開案は、[HC08時点のロードマップ](https://github.com/rolo9/capability-lab/blob/13a4b3229de24843b1ee11275389912f16489a13/ROADMAP.md)と[引き継ぎ記録](learning/2026-11-25-hc08-succession.md)で振り返れる。
 
+実践で判断が変わったときは、既存の学習記録に前提・理由・実証範囲を残し、通常入口から読み戻す。別案件に効く場合は[既存の還元手順](learning/human-capability-2-proposal.md#学びを設計に返す)を使う。
+
 ## 目的と二本柱
 
 自分で問いを立て、道具や手法を選んだ理由を説明し、結果を別の場面に使えるか判断する力を育てる。
