@@ -32,6 +32,8 @@
 
 ## 技術選択と実践
 
+[システム設計の並行学習（試行）](learning/systems/start.md)はスマホから開始可。通常のML・DLの続きとMac実習の順番は維持する。
+
 Pythonを実行する際は、[Docker環境構築編（Apple Silicon Mac）](docs/docker-setup-mac.md)から始める。各単元の冒頭にこの共通入口を置き、その回に追加で必要な準備があれば単元内で示す。
 
 | 学ぶ順 | 自分で判断できること | 次に生まれる問い |
