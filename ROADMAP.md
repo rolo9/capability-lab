@@ -38,7 +38,7 @@ Hiro原文「では学びは二つのHuman Capabilityで進めます、書籍は
 
 ## 技術選択と実践
 
-[システム設計の並行学習（試行）](learning/systems/start.md)はスマホから開始可。通常のML・DLの続きとMac実習の順番は維持する。
+[システム設計の並行学習（試行）](learning/systems/start.md)はスマホから開始可。通常のML・DLの続きとMac実習の順番は維持する。 両系列とも学習記録は担当の非公開手順（hc-resume.md「学習記録の追加」）に従い、教材・本人の疑問・理解の申告・別条件での回答を区別する。Systemsは同手順の「Systemsの再開」から扱う。公開教材に個人の記録を転記しない。
 
 Pythonを実行する際は、[Docker環境構築編（Apple Silicon Mac）](docs/docker-setup-mac.md)から始める。各単元の冒頭にこの共通入口を置き、その回に追加で必要な準備があれば単元内で示す。
 
