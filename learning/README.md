@@ -42,6 +42,7 @@ iPhoneで思い出したいときは、まず概念のリンクを開く。式�
 | MNIST・線形SVM・RBFカーネルSVM | 横にずらした画像を中央寄せし、同じテスト1万枚で2モデルの正解率を比較 | [学習記録](2026-12-26-mnist-svm-practice.md) · [出力付き実習Notebook](../notebooks/mnist-svm-comparison-practice.ipynb) |
 | MNIST・評価時の中央寄せ | モデルと評価画像を固定し、中央寄せあり・なしを比較する追試 | [追試の条件と保存状況](2026-12-26-mnist-svm-practice.md#追試評価画像の中央寄せありなし) · [追試Notebook](../notebooks/mnist-svm-centering-practice.ipynb) |
 | SQLite・読み取りの一貫性・WAL | 2接続で更新を挟み、読み取りトランザクションの有無で合計を比較 | [Systems実習記録](systems/2026-12-26-sqlite-read-consistency.md) · [出力付きNotebook](../notebooks/sqlite-read-consistency.ipynb) |
+| SQLite・更新競合・障害回復・冪等性 | 最後の1個、COMMIT前後の強制終了、操作IDの復元 | [実習記録と出力付き2冊](systems/2026-12-26-sqlite-recovery.md) |
 
 ## 現行の決定を探す
 
