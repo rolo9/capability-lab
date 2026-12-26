@@ -15,6 +15,12 @@
 
 この学習枚数・前処理・モデル設定では、RBFの正解率が3条件とも約8ポイント高かった。位置ごとの差が小さいのは中央寄せ後の比較で、中央寄せを外した場合の精度は未計測。移動で画像の外に出た画素は中央寄せで復元できない。今回の引き継ぎでは保存済み出力を読み戻し、再学習と本人による説明・応用の確認は行っていない。
 
+## 追試：評価画像の中央寄せあり・なし
+
+[中央寄せ比較Notebook](../notebooks/mnist-svm-centering-practice.ipynb)では、前回と同じ設定で学習した線形SVMとRBF SVMを固定する。正解ラベルと評価元の1万枚も固定し、元画像・右3画素・左3画素の各条件で、評価時の横方向の中央寄せだけを変える。両条件とも784次元に展開し、画素値を0〜1に正規化する。
+
+再開時は実行前の予想を記録し、まず「7」の筆跡の範囲と入力画像を左右の移動前後で確認する。採点セルの `evaluation_modes = (True,)` に `False` を加えると、正解数・正解率・両条件の差（pp）を表示し、次のセルでグラフを描く。新規カーネルでは冒頭から実行し、入力ファイルのSHA-256とライブラリ版も出力に残す。2026-12-26の保存時点で追試Notebookに実行出力はなく、中央寄せなしの正解率と条件間の差は未確認。
+
 ## データと出典
 
 Yann LeCun、Corinna Cortes、C. J. C. BurgesのMNIST handwritten digit database。取得元はTensorFlow/Kerasの [`mnist.npz`](https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz)。検収時のコンテナキャッシュのSHA-256は `731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1`。原データのファイルはコミットせず、Notebookに抜粋・移動・中央寄せした画像の図を保存した。図中のMNIST画像とその加工は [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) に従う。[データセットの出典と利用条件](https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data)

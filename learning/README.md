@@ -40,6 +40,8 @@ iPhoneで思い出したいときは、まず概念のリンクを開く。式�
 | k近傍法・KNN・k-nearest neighbors | 入力が似ている過去の事例から予測する手法。この取り組みでの実習記録はこれから | [ロードマップ上の位置づけ](../ROADMAP.md#決定木の横にあるml手法) |
 | 二値分類・再現率・誤検出率・混同行列 | 手書きの8を拾い、確認の負担と見逃しを計測 | [分類の設計・実行記録](2026-11-23-digit-classification.md) |
 | MNIST・線形SVM・RBFカーネルSVM | 横にずらした画像を中央寄せし、同じテスト1万枚で2モデルの正解率を比較 | [学習記録](2026-12-26-mnist-svm-practice.md) · [出力付き実習Notebook](../notebooks/mnist-svm-comparison-practice.ipynb) |
+| MNIST・評価時の中央寄せ | モデルと評価画像を固定し、中央寄せあり・なしを比較する追試 | [追試の条件と保存状況](2026-12-26-mnist-svm-practice.md#追試評価画像の中央寄せありなし) · [追試Notebook](../notebooks/mnist-svm-centering-practice.ipynb) |
+| SQLite・読み取りの一貫性・WAL | 2接続で更新を挟み、読み取りトランザクションの有無で合計を比較 | [Systems実習記録](systems/2026-12-26-sqlite-read-consistency.md) · [出力付きNotebook](../notebooks/sqlite-read-consistency.ipynb) |
 
 ## 現行の決定を探す
 
