@@ -84,6 +84,16 @@ docker exec -w /app capability-lab-jupyter python learning/statistics-ai/01-obse
 
 Notebookを使うときはMacのターミナルで `make jupyter` を実行すると、ブラウザで開けます。マウント先の `/app` 以下に保存した変更は手元のフォルダに残ります。GitHubにも残したい変更は、コミットして、1で認証した自分のリポジトリへプッシュします。作業を終えるときは保存してから `make down` でコンテナを停止します。
 
+## 稼働確認記録（2026-12-26 JST）
+
+Apple Silicon（arm64）、macOS 27.3.1、Git 2.54.0、Docker Desktop 4.103.0、Docker Engine 29.10.2。既存の `capability-lab-jupyter` は `capability-lab:hc08` を使い、教材フォルダを `/app` に読み書き可能でマウントしていた。コンテナ内の作業ディレクトリは `/app/notebooks`。Mac側の公開先は `127.0.0.1:8889`。
+
+ローカル `main` の `fedf079` を、原本を退避してからGitHubの `main`（`2f7b4e8`）へfast-forwardした。同期の前後で同じコンテナが稼働し、Macから `/lab` はHTTP 302、認証済みの `/lab` と同期後のNotebook 7件の読み出しはHTTP 200。全7件のセル本文・実行番号・保存出力がJupyter APIとディスクで一致し、MacとコンテナでファイルのSHA-256も一致した。
+
+実測した版はPython 3.13.16、JupyterLab 4.6.4、Jupyter Server 2.21.1、ipykernel 7.4.0。JupyterのAPIに `python3` カーネルが登録されており、NumPy 2.5.4とscikit-learn 1.9.1（`LinearSVC`、`SVC` を含む）のインポートが通った。既存コンテナのパッケージ版は同期後の `requirements.lock` の全項目と一致した。
+
+既存環境を継続利用したため、イメージの再ビルド、コンテナの再起動、Notebookの再実行、ブラウザの表示と既存タブの未保存状態、クリーンクローンからの再現は今回の検収範囲外。停止中は `make up` → `make jupyter`、稼働中は `make jupyter`。終了時はNotebookを保存して `make down`。[MNIST実習の実行結果と保全記録](../learning/2026-12-26-mnist-svm-practice.md)
+
 ## Mac以外で実行する場合
 
 以下は環境ごとに置き換える箇所です。この教材で動作確認の記録があるのはApple Silicon Macです。Intel搭載のMacを使う場合は、公式手順で対応するDocker Desktopを確認し、同じ手順で動くか確かめてください。
