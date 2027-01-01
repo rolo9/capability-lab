@@ -8,7 +8,7 @@
 
 過去の実行証拠・公開条件・資料リンクは[整理前のREADME](https://github.com/rolo9/capability-lab/blob/139f1029b18bfe521874f88f9c808cee6311022f/README.md)に保持する。公開可能な教材と検証のみをこのリポジトリに置く。
 
-**通常の開始・再開**　ML・DL、Systemsともに[実験から始める](learning/human-capability-2-proposal.md#実験から始める2027-01-01)を優先する。下記の例は参考教材。
+**通常の開始・再開**　ML・DL、Systemsともに[身近な疑問から始める](learning/human-capability-2-proposal.md#身近な疑問から始める2027-01-01)を優先する。下記の例は参考教材。
 
 ## 実践から基礎を見つける
 
